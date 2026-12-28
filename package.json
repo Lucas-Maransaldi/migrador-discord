@@ -1,0 +1,20 @@
+{
+  "name": "discord-migracao",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "check": "node src/check.js",
+    "export": "node src/export.js",
+    "restore": "node src/restore.js",
+    "messages": "node src/messages.js",
+    "member-roles": "node src/member-roles.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "discord.js": "14.29.0"
+  }
+}
